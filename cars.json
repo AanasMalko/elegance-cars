@@ -24,18 +24,6 @@
     "photo": "assets/cars/747053.jpg"
   },
   {
-    "id": "493022",
-    "make": "Mercedes-Benz",
-    "model": "G-Class Brabus",
-    "year": 2025,
-    "km": 12000,
-    "fuel": "Essence",
-    "gearbox": "",
-    "body": "SUV",
-    "url": "https://www.moteur.ma/fr/voiture/achat-voiture-occasion/detail-annonce/493022/mercedes-benz-classe-g.html",
-    "photo": "assets/cars/493022.jpg"
-  },
-  {
     "id": "745083",
     "make": "Mercedes-Benz",
     "model": "Classe GLC",
@@ -58,18 +46,6 @@
     "body": "SUV",
     "url": "https://www.moteur.ma/fr/voiture/achat-voiture-occasion/detail-annonce/712565/porsche-cayenne.html",
     "photo": "assets/cars/712565.jpg"
-  },
-  {
-    "id": "760704",
-    "make": "Mercedes-Benz",
-    "model": "Classe CLA",
-    "year": 2020,
-    "km": 160000,
-    "fuel": "Diesel",
-    "gearbox": "Automatique",
-    "body": "Berline",
-    "url": "https://www.moteur.ma/fr/voiture/achat-voiture-occasion/detail-annonce/760704/mercedes-benz-classe-cla.html",
-    "photo": "assets/cars/760704.jpg"
   },
   {
     "id": "761935",
@@ -96,6 +72,30 @@
     "photo": "assets/cars/666289.jpg"
   },
   {
+    "id": "773536",
+    "make": "Mercedes-Benz",
+    "model": "GLB",
+    "year": 2026,
+    "km": 0,
+    "fuel": "Essence",
+    "gearbox": "Automatique",
+    "body": "SUV",
+    "url": "https://www.moteur.ma/fr/voiture/achat-voiture-occasion/detail-annonce/773536/mercedes-benz-autre.html",
+    "photo": "assets/cars/773536.jpg"
+  },
+  {
+    "id": "760704",
+    "make": "Mercedes-Benz",
+    "model": "Classe CLA",
+    "year": 2020,
+    "km": 160000,
+    "fuel": "Diesel",
+    "gearbox": "Automatique",
+    "body": "Berline",
+    "url": "https://www.moteur.ma/fr/voiture/achat-voiture-occasion/detail-annonce/760704/mercedes-benz-classe-cla.html",
+    "photo": "assets/cars/760704.jpg"
+  },
+  {
     "id": "666178",
     "make": "Lamborghini",
     "model": "Urus SE",
@@ -106,18 +106,6 @@
     "body": "SUV",
     "url": "https://www.moteur.ma/fr/voiture/achat-voiture-occasion/detail-annonce/666178/lamborghini-autre.html",
     "photo": "assets/cars/666178.jpg"
-  },
-  {
-    "id": "700108",
-    "make": "Mercedes-Benz",
-    "model": "GLE 350 de",
-    "year": 2026,
-    "km": 0,
-    "fuel": "Hybride rechargeable",
-    "gearbox": "",
-    "body": "SUV",
-    "url": "https://www.moteur.ma/fr/voiture/achat-voiture-occasion/detail-annonce/700108/mercedes-benz-classe-gle.html",
-    "photo": "assets/cars/700108.jpg"
   },
   {
     "id": "492474",
@@ -144,18 +132,6 @@
     "photo": "assets/cars/747021.jpg"
   },
   {
-    "id": "773536",
-    "make": "Mercedes-Benz",
-    "model": "GLB",
-    "year": 2026,
-    "km": 0,
-    "fuel": "Essence",
-    "gearbox": "Automatique",
-    "body": "SUV",
-    "url": "https://www.moteur.ma/fr/voiture/achat-voiture-occasion/detail-annonce/773536/mercedes-benz-autre.html",
-    "photo": "assets/cars/773536.jpg"
-  },
-  {
     "id": "717870",
     "make": "Mercedes-Benz",
     "model": "E 220 d",
@@ -178,6 +154,30 @@
     "body": "Berline",
     "url": "https://www.moteur.ma/fr/voiture/achat-voiture-occasion/detail-annonce/773508/mercedes-benz-classe-s.html",
     "photo": "assets/cars/773508.jpg"
+  },
+  {
+    "id": "493022",
+    "make": "Mercedes-Benz",
+    "model": "G-Class Brabus",
+    "year": 2025,
+    "km": 12000,
+    "fuel": "Essence",
+    "gearbox": "",
+    "body": "SUV",
+    "url": "https://www.moteur.ma/fr/voiture/achat-voiture-occasion/detail-annonce/493022/mercedes-benz-classe-g.html",
+    "photo": "assets/cars/493022.jpg"
+  },
+  {
+    "id": "700108",
+    "make": "Mercedes-Benz",
+    "model": "GLE 350 de",
+    "year": 2026,
+    "km": 0,
+    "fuel": "Hybride rechargeable",
+    "gearbox": "",
+    "body": "SUV",
+    "url": "https://www.moteur.ma/fr/voiture/achat-voiture-occasion/detail-annonce/700108/mercedes-benz-classe-gle.html",
+    "photo": "assets/cars/700108.jpg"
   },
   {
     "id": "725555",
