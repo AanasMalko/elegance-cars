@@ -156,6 +156,18 @@
     "photo": "assets/cars/773508.jpg"
   },
   {
+    "id": "775703",
+    "make": "Mercedes-Benz",
+    "model": "Classe C63",
+    "year": 2008,
+    "km": 156000,
+    "fuel": "Essence",
+    "gearbox": "Automatique",
+    "body": "SUV",
+    "url": "https://www.moteur.ma/fr/voiture/achat-voiture-occasion/detail-annonce/775703/mercedes-benz-classe-c.html",
+    "photo": "assets/cars/775703.jpg"
+  },
+  {
     "id": "493022",
     "make": "Mercedes-Benz",
     "model": "G-Class Brabus",
