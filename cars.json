@@ -24,6 +24,18 @@
     "photo": "assets/cars/700108.jpg"
   },
   {
+    "id": "491316",
+    "make": "Mercedes-Benz",
+    "model": "GLE",
+    "year": 2026,
+    "km": 0,
+    "fuel": "Essence",
+    "gearbox": "",
+    "body": "SUV",
+    "url": "https://www.moteur.ma/fr/voiture/achat-voiture-occasion/detail-annonce/491316/mercedes-benz-classe-gle.html",
+    "photo": "assets/cars/491316.jpg"
+  },
+  {
     "id": "493022",
     "make": "Mercedes-Benz",
     "model": "G-Class Brabus",
@@ -180,18 +192,6 @@
     "photo": "assets/cars/747021.jpg"
   },
   {
-    "id": "717870",
-    "make": "Mercedes-Benz",
-    "model": "E 220 d",
-    "year": 2026,
-    "km": 0,
-    "fuel": "Diesel",
-    "gearbox": "",
-    "body": "Berline",
-    "url": "https://www.moteur.ma/fr/voiture/achat-voiture-occasion/detail-annonce/717870/mercedes-benz-classe-e.html",
-    "photo": "assets/cars/717870.jpg"
-  },
-  {
     "id": "773508",
     "make": "Mercedes-Benz",
     "model": "Classe S",
@@ -214,6 +214,18 @@
     "body": "SUV",
     "url": "https://www.moteur.ma/fr/voiture/achat-voiture-occasion/detail-annonce/775703/mercedes-benz-classe-c.html",
     "photo": "assets/cars/775703.jpg"
+  },
+  {
+    "id": "717870",
+    "make": "Mercedes-Benz",
+    "model": "E 220 d",
+    "year": 2026,
+    "km": 0,
+    "fuel": "Diesel",
+    "gearbox": "",
+    "body": "Berline",
+    "url": "https://www.moteur.ma/fr/voiture/achat-voiture-occasion/detail-annonce/717870/mercedes-benz-classe-e.html",
+    "photo": "assets/cars/717870.jpg"
   },
   {
     "id": "725555",
@@ -502,17 +514,5 @@
     "body": "SUV",
     "url": "https://www.moteur.ma/fr/voiture/achat-voiture-occasion/detail-annonce/471276/mercedes-benz-classe-glc.html",
     "photo": "assets/cars/471276.jpg"
-  },
-  {
-    "id": "491316",
-    "make": "Mercedes-Benz",
-    "model": "GLE",
-    "year": 2026,
-    "km": 0,
-    "fuel": "Essence",
-    "gearbox": "",
-    "body": "SUV",
-    "url": "https://www.moteur.ma/fr/voiture/achat-voiture-occasion/detail-annonce/491316/mercedes-benz-classe-gle.html",
-    "photo": "assets/cars/491316.jpg"
   }
 ]
